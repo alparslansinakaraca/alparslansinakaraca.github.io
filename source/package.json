@@ -1,0 +1,9 @@
+{
+  "name": "alparslan-sina-karaca-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "build": "node build.js"
+  }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hakkımda – Alparslan Sina Karaca</title>
+  <meta name="description" content="Alparslan Sina Karaca hakkında: hikâye, beceriler, deneyim ve eğitim.">
+  <meta name="theme-color" content="#06283D">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body data-page="about" data-root="../" data-active="about">
+
+  <div data-include="components/layout/header.html"></div>
+
+  <main>
+    <div data-include="components/layout/page-hero.html" data-title="Hakkımda" data-description="Çalışmalarımın ardındaki hikâye, beceriler ve deneyim." data-crumb="Hakkımda"></div>
+    <div data-include="components/about-page/story.html"></div>
+    <div data-include="components/about-page/skills.html"></div>
+    <div data-include="components/about-page/timeline.html"></div>
+    <div data-include="components/about-page/values.html"></div>
+    <div data-include="components/about-page/cta.html"></div>
+  </main>
+
+  <div data-include="components/layout/footer.html"></div>
+  <div data-include="components/layout/back-to-top.html"></div>
+
+  <noscript><p style="padding:6rem 1.5rem;text-align:center">Bu site için JavaScript gereklidir.</p></noscript>
+
+  <!-- JS dosyaları yalnızca FONKSİYON içerir; HTML bileşenlerini include.js yükler -->
+  <script src="../assets/js/config/site.config.js"></script>
+  <script src="../assets/js/core/include.js"></script>
+  <script src="../assets/js/modules/header.js"></script>
+  <script src="../assets/js/modules/typewriter.js"></script>
+  <script src="../assets/js/modules/reveal.js"></script>
+  <script src="../assets/js/modules/contact-form.js"></script>
+  <script src="../assets/js/modules/ui.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

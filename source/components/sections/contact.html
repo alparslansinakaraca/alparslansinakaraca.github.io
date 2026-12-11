@@ -1,0 +1,44 @@
+<section id="contact" class="section contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-head__eyebrow">İletişim</span>
+      <h2>Bana <span class="text-gradient">Ulaşın</span></h2>
+      <p>Aklınızda bir proje mi var? Bana mesaj gönderin, bir iş günü içinde dönüş yapayım.</p>
+    </div>
+
+    <div class="contact__grid">
+      <div class="contact__info reveal">
+        <h3>Birlikte çalışalım</h3>
+        <p>Fikrinizi, hedeflerinizi ve takviminizi anlatın. Önerilerimi ve net bir tahmini seve seve paylaşırım.</p>
+        <div class="info-list">
+          <a class="info-item" href="mailto:iletisim@alparslansinakaraca.com"><i class='bx bx-envelope'></i><div><small>E-posta</small><strong>iletisim@alparslansinakaraca.com</strong></div></a>
+          <a class="info-item" href="tel:+905550000000"><i class='bx bx-phone'></i><div><small>Telefon</small><strong>+90 555 000 00 00</strong></div></a>
+          <div class="info-item"><i class='bx bx-map'></i><div><small>Konum</small><strong>İstanbul, Türkiye</strong></div></div>
+        </div>
+        <div data-include="components/ui/social-links.html"></div>
+      </div>
+
+      <form class="contact-form reveal" data-delay="2" novalidate>
+        <div class="form-row">
+          <div class="field"><label for="c-name">Ad Soyad <span>*</span></label>
+            <input id="c-name" name="name" type="text" autocomplete="name" placeholder="Adınız ve soyadınız"><p class="field__error"></p></div>
+          <div class="field"><label for="c-email">E-posta Adresi <span>*</span></label>
+            <input id="c-email" name="email" type="email" autocomplete="email" placeholder="ornek@eposta.com"><p class="field__error"></p></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="c-phone">Telefon Numarası</label>
+            <input id="c-phone" name="phone" type="tel" autocomplete="tel" placeholder="+90 5xx xxx xx xx"><p class="field__error"></p></div>
+          <div class="field"><label for="c-subject">Konu <span>*</span></label>
+            <input id="c-subject" name="subject" type="text" placeholder="Size nasıl yardımcı olabilirim?"><p class="field__error"></p></div>
+        </div>
+        <div class="field"><label for="c-message">Mesajınız <span>*</span></label>
+          <textarea id="c-message" name="message" placeholder="Projenizden kısaca bahsedin..."></textarea><p class="field__error"></p></div>
+
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn btn--primary"><span class="btn__label">Mesajı Gönder</span> <i class='bx bx-send'></i></button>
+        <div class="form-status" role="status" aria-live="polite"></div>
+        <p class="form-note">Bilgileriniz yalnızca mesajınıza yanıt vermek için kullanılır.</p>
+      </form>
+    </div>
+  </div>
+</section>
